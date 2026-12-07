@@ -39,7 +39,7 @@ projet/
 Aucune installation n'est nécessaire : il suffit d'ouvrir `projet/index.html` dans un navigateur.
 
 ```bash
-git clone https://github.com/CarlC44/Projet-Web.git
+git clone https://github.com/CarlC44/Gotham-City.git
 ```
 
 ## Ce que ce projet m'a appris
